@@ -1,14 +1,14 @@
-# Release v0.4.0
+# Release v0.4.2
 
-## ✨ 新特性
-- 直播页全面重做为鸿蒙版 SwiftTV 一体化风格，同步换用鸿蒙版应用图标（上游 [82e892d](https://github.com/xxl6097/TVBoxWeb/commit/82e892d)）
+## 🐛 修复
+- 直播页手机端抽屉占满整屏，收敛为 64% 侧栏（与鸿蒙版保持一致）（上游 [9bacf5b](https://github.com/xxl6097/TVBoxWeb/commit/9bacf5b)）
 
 ## 📦 依赖变更
-- 升级 xxl6097/TVBoxWeb：v1.13.0 → v1.14.0
-- 上游重构直播页 UI 并更新应用图标，视觉体验全面焕新
+- 升级 xxl6097/TVBoxWeb：v1.14.1 → v1.14.2
+- 上游修复直播页手机端抽屉样式，改善移动端体验
 
 ## 🔗 完整变更
-https://github.com/xxl6097/TVWeb/compare/v0.3.0...v0.4.0
+https://github.com/xxl6097/TVWeb/compare/v0.4.1...v0.4.2
 
 ---
 ### 🚀 github加速
