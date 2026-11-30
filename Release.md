@@ -1,14 +1,14 @@
-# Release v0.4.2
+# Release v0.5.0
 
-## 🐛 修复
-- 直播页手机端抽屉占满整屏，收敛为 64% 侧栏（与鸿蒙版保持一致）（上游 [9bacf5b](https://github.com/xxl6097/TVBoxWeb/commit/9bacf5b)）
+## ✨ 新特性
+- 订阅根部 `ignoreAthical=true` 时全站隐藏伦理片，优化内容过滤能力（上游 [6282e7a](https://github.com/xxl6097/TVBoxWeb/commit/6282e7a)）
 
 ## 📦 依赖变更
-- 升级 xxl6097/TVBoxWeb：v1.14.1 → v1.14.2
-- 上游修复直播页手机端抽屉样式，改善移动端体验
+- 升级 xxl6097/TVBoxWeb：v1.14.2 → v1.14.3
+- 上游新增订阅级伦理片过滤开关，增强内容管控灵活性
 
 ## 🔗 完整变更
-https://github.com/xxl6097/TVWeb/compare/v0.4.1...v0.4.2
+https://github.com/xxl6097/TVWeb/compare/v0.4.2...v0.5.0
 
 ---
 ### 🚀 github加速
