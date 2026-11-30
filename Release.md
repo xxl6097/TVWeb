@@ -1,14 +1,14 @@
-# Release v0.3.0
+# Release v0.4.0
 
 ## ✨ 新特性
-- 失效源站自动换源并续上原进度，提升播放连贯性与容错能力（上游 [7f0b406](https://github.com/xxl6097/TVBoxWeb/commit/7f0b406)）
+- 直播页全面重做为鸿蒙版 SwiftTV 一体化风格，同步换用鸿蒙版应用图标（上游 [82e892d](https://github.com/xxl6097/TVBoxWeb/commit/82e892d)）
 
 ## 📦 依赖变更
-- 升级 xxl6097/TVBoxWeb：v1.12.2 → v1.13.0
-- 上游新增失效源站的自动换源与进度续接能力，优化用户播放体验
+- 升级 xxl6097/TVBoxWeb：v1.13.0 → v1.14.0
+- 上游重构直播页 UI 并更新应用图标，视觉体验全面焕新
 
 ## 🔗 完整变更
-https://github.com/xxl6097/TVWeb/compare/v0.2.0...v0.3.0
+https://github.com/xxl6097/TVWeb/compare/v0.3.0...v0.4.0
 
 ---
 ### 🚀 github加速
