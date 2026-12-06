@@ -22,6 +22,12 @@ func Run(ctx context.Context, addr, user, pass string, gs igs.Service, stdout, s
 		tvbox.WithVersion(pkg.AppVersion),
 		// 注入升级器：go-service 代理感知下载 + 委托 igs.Service 替换和重启
 		tvbox.WithUpgrader(NewUpgrader(gs)),
+		// 内置屏蔽词：分类名 / 类型名命中即隐藏。
+		// 订阅 JSON 根部的 ignoreAthical 会在此基础上追加，二者取并集。
+		tvbox.WithIgnoreWords(
+			"伦理片", "港台三级", "三级", "伦理", "倫理",
+			"韩国伦理", "西方伦理", "日本伦理",
+		),
 	}
 
 	// 有用户名密码时启用登录保护（v1.7.0 新增）
