@@ -22,6 +22,8 @@ func Run(ctx context.Context, addr, user, pass string, gs igs.Service, stdout, s
 		tvbox.WithVersion(pkg.AppVersion),
 		// 注入升级器：go-service 代理感知下载 + 委托 igs.Service 替换和重启
 		tvbox.WithUpgrader(NewUpgrader(gs)),
+		// 注入重启器：设置页「系统更新 → 重启服务」调用 igs.Service.Restart()
+		tvbox.WithRestarter(Restarter(gs)),
 		// 内置屏蔽词：分类名 / 类型名命中即隐藏。
 		// 订阅 JSON 根部的 ignoreAthical 会在此基础上追加，二者取并集。
 		tvbox.WithIgnoreWords(
